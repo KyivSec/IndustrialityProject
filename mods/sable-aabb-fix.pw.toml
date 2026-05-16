@@ -1,0 +1,13 @@
+name = "Sable AABB Fix"
+filename = "sablefix-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RWDZX4wK/versions/jBUqQC9e/sablefix-2.0.0.jar"
+hash-format = "sha512"
+hash = "027ed97eab00a61f119ae93820f2d46f64242d9b6be3488fc9218117e4dfa8044c8d3b955203c62f76dd40edcf35b76117f81a787db269689b52c6efd6721c4c"
+
+[update]
+[update.modrinth]
+mod-id = "RWDZX4wK"
+version = "jBUqQC9e"
